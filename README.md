@@ -62,3 +62,4 @@ Set a temperature threshold alert on day one, not later. It takes a minute in th
 Afterburner Overlay is an independent project and is not affiliated with or endorsed by any graphics card, motherboard or game engine vendor. Mentioned brand names remain the property of their respective owners.
 
 <!-- m:ed81bb3d59 -->
+
